@@ -18,7 +18,7 @@
     "less-plugin-csscomb": "0.0.2",
     "rimraf": "2.5.2",
     "serve-static": "1.10.2",
-    "start-server-and-test": "^2.0.0",
+    "start-server-and-test": "2.0.5",
     "wrench": "1.5.8"
   },
   "scripts": {
