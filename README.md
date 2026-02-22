@@ -1,6 +1,6 @@
-# Bonita portal js
+# KireiBPM portal js
 
-Part of bonita portal written using AngularJs
+Part of KireiBPM portal written using AngularJs
 
 ## Requirements
 - node.js > v6.9.4 
@@ -11,7 +11,7 @@ Part of bonita portal written using AngularJs
 Please run `yarn install` and `yarn build` at least once before launching any of the following tasks
 
 ### Launch project in development mode
-Before running project in development mode, you need to launch a Bonita backend available on URL http://localhost:8080/
+Before running project in development mode, you need to launch a KireiBPM backend available on URL http://localhost:8080/
 Then launch:
 
     yarn start
@@ -51,4 +51,5 @@ Project can also be built using maven
 
     ./mvnw clean package [-Pe2e]
 
+This will build the project, package it in a zip file and, run end to end test if _e2e_ profile is activated
 This will build the project, package it in a zip file and, run end to end test if _e2e_ profile is activated

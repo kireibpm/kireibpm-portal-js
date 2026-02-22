@@ -581,7 +581,7 @@ module.exports = function (grunt) {
         dest: 'target/docs',
         html5Mode: true,
         startPage: '/api',
-        title: 'Bonita Portal JS Documentation',
+        title: 'KireiBPM Portal JS Documentation',
         bestMatch: true
       },
       all: ['<%= portaljs.app %>/features/**/*.js', '<%= portaljs.app %>/common/**/*.js']
