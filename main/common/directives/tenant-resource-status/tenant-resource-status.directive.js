@@ -19,7 +19,7 @@
 
   angular
     .module('org.bonitasoft.common.directives.tenantResourceStatus',
-      ['org.bonitasoft.common.resources',
+      ['org.kireibpm.common.resources',
         'org.bonitasoft.common.moment',
         'gettext'
       ])

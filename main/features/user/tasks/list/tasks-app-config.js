@@ -4,7 +4,7 @@
    * module that contains taskapp API related config
    */
   angular
-    .module('org.bonitasoft.features.user.tasks.app.config', ['org.bonitasoft.common.resources'])
+    .module('org.bonitasoft.features.user.tasks.app.config', ['org.kireibpm.common.resources'])
   /**
    * TASK_FILTERS associates API ressource with predifined filters parameters.
    * @see taskapp.TaskFilters

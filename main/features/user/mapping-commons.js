@@ -22,7 +22,7 @@
    * defines properties shared between mapping features (actors and process manager currently)
    */
   angular.module('org.bonitasoft.features.user.mappings', ['org.bonitasoft.common.i18n',
-    'org.bonitasoft.common.resources.store'])
+    'org.kireibpm.common.resources.store'])
     .value('MAPPING_PROFILES', {
       USER: 'USER',
       GROUP: 'GROUP',

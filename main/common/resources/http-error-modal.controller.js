@@ -2,7 +2,7 @@
   'use strict';
 
   angular
-    .module('org.bonitasoft.common.resources')
+    .module('org.kireibpm.common.resources')
     .controller('httpErrorModalCtrl', function ($scope, $modalInstance, messages) {
 
       $scope.messages = messages;

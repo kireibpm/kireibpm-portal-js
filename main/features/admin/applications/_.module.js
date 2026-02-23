@@ -17,7 +17,7 @@
   'use strict';
 
   angular.module('org.bonitasoft.features.admin.applications', [
-    'org.bonitasoft.common.resources',
+    'org.kireibpm.common.resources',
     'org.bonitasoft.features.admin.applications.list',
     'org.bonitasoft.features.admin.applications.details',
     'angularFileUpload',

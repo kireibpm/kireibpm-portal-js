@@ -29,7 +29,7 @@
       processCategoryAPI, processConnectorAPI, parameterAPI, customUserInfoAPI;
     var mockModal = jasmine.createSpyObj('$modal', ['open']);
 
-    beforeEach(module('org.bonitasoft.common.resources'));
+    beforeEach(module('org.kireibpm.common.resources'));
     beforeEach(module(function($provide) {
       $provide.value('$window', mockWindow);
       $provide.value('$modal', mockModal);

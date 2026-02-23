@@ -20,7 +20,7 @@
 
     var stringTemplater;
 
-    beforeEach(module('org.bonitasoft.common.filters.stringTemplater'));
+    beforeEach(module('org.kireibpm.common.filters.stringTemplater'));
 
     beforeEach(inject(function($filter) {
       stringTemplater = $filter('stringTemplater');

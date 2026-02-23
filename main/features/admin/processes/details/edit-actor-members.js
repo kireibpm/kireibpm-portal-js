@@ -23,7 +23,7 @@
     'ui.router',
     'angular-growl',
     'isteven-multi-select',
-    'org.bonitasoft.common.resources.store',
+    'org.kireibpm.common.resources.store',
     'org.bonitasoft.features.admin.mappings',
     'org.bonitasoft.common.actors.selectbox'
   ])

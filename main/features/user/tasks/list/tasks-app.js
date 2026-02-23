@@ -13,7 +13,7 @@
     'org.bonitasoft.features.user.tasks.ui.iframe.spy',
     'common.screen',
     'common.iframe',
-    'org.bonitasoft.common.resources',
+    'org.kireibpm.common.resources',
     'ui.bootstrap.modal',
     'ui.bootstrap.buttons',
     'ui.bootstrap.dropdown',

@@ -20,7 +20,7 @@
   angular.module('org.bonitasoft.features.admin.applications.delete',
     [
       'ui.bootstrap',
-      'org.bonitasoft.common.resources',
+      'org.kireibpm.common.resources',
       'org.bonitasoft.common.i18n'
     ])
     .controller('deleteApplicationCtrl', ['$scope', 'applicationAPI', '$modalInstance', 'application', 'i18nService',

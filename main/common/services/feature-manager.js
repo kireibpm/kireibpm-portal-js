@@ -24,7 +24,7 @@
   var featuresList = [];
 
   angular.module('org.bonitasoft.service.features', [
-    'org.bonitasoft.common.resources.store'
+    'org.kireibpm.common.resources.store'
   ]).constant('FEATURES', {
     monitoring : 'PROCESS_MONITORING',
     accessControl : 'BDM_ACCESSCONTROL',

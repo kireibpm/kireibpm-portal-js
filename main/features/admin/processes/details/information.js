@@ -21,7 +21,7 @@
     'org.bonitasoft.common.filters.date.parser',
     'ui.bootstrap',
     'angular-growl',
-    'org.bonitasoft.common.resources.store',
+    'org.kireibpm.common.resources.store',
     'org.bonitasoft.features.admin.processes.details.information.categories',
     'org.bonitasoft.common.i18n'
   ])

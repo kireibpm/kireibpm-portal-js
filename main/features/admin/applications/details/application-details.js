@@ -19,7 +19,7 @@
 
   angular.module('org.bonitasoft.features.admin.applications.details', [
     'ui.bootstrap',
-    'org.bonitasoft.common.resources',
+    'org.kireibpm.common.resources',
     'ui.router',
     'org.bonitasoft.common.directives.bootstrap-form-control',
     'org.bonitasoft.common.directives.avatar-upload',

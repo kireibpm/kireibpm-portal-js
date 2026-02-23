@@ -87,7 +87,7 @@
     }
   ];
 
-  var module = angular.module('org.bonitasoft.common.resources')
+  var module = angular.module('org.kireibpm.common.resources')
     .constant('API_PATH', API_PATH)
 
     /**
@@ -109,6 +109,19 @@
         var $modal;
         var i18nService;
         var confirmationModalIsOpen = false;
+
+        function getI18nKey(key) {
+          if (!i18nService) {
+            try {
+              i18nService = $injector.get('i18nService');
+            } catch (e) {
+              // i18nService is optional in some unit tests / minimal module setups
+              i18nService = null;
+            }
+          }
+
+          return i18nService ? i18nService.getKey(key) : key;
+        }
 
         var openConfirmationModal = function (errorInfo, redirectMessage, remainMessage) {
           try {
@@ -169,16 +182,15 @@
         return {
           'responseError': function (rejection) {
             if (!confirmationModalIsOpen) {
-              i18nService = i18nService || $injector.get('i18nService');
               if (rejection.status === 401 && !/\/API\/platform\/license/.test(rejection.config.url) && isBonitaAPIURL(rejection.config.url)) {
-                openConfirmationModal(i18nService.getKey('resources.error.session.info'),
-                  i18nService.getKey('resources.error.session.redirect'),
-                  i18nService.getKey('resources.error.session.remain'));
+                openConfirmationModal(getI18nKey('resources.error.session.info'),
+                  getI18nKey('resources.error.session.redirect'),
+                  getI18nKey('resources.error.session.remain'));
               }
               if (rejection.status === 503 && isBonitaAPIURL(rejection.config.url)) {
-                openConfirmationModal(i18nService.getKey('resources.error.maintenance.info'),
-                  i18nService.getKey('resources.error.maintenance.redirect'),
-                  i18nService.getKey('resources.error.maintenance.remain'));
+                openConfirmationModal(getI18nKey('resources.error.maintenance.info'),
+                  getI18nKey('resources.error.maintenance.redirect'),
+                  getI18nKey('resources.error.maintenance.remain'));
               }
             }
             return $q.reject(rejection);

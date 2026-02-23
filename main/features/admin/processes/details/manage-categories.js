@@ -19,7 +19,7 @@
 
   angular.module('org.bonitasoft.features.admin.processes.details.information.categories', [
     'ui.bootstrap',
-    'org.bonitasoft.common.resources.store',
+    'org.kireibpm.common.resources.store',
     'angular-growl',
     'gettext'
   ]).controller('ManageCategoryMappingModalInstanceCtrl', function ($scope, categoryAPI, process, gettextCatalog, $modalInstance, store, initiallySelectedCategories, allCategories, categoryManager) {

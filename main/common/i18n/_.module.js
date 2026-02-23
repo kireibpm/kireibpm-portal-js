@@ -4,7 +4,7 @@
   angular.module('org.bonitasoft.common.i18n', [
     'ngCookies',
     'gettext',
-    'org.bonitasoft.common.resources'
+    'org.kireibpm.common.resources'
   ]);
 
 })();

@@ -19,8 +19,8 @@
 
   angular.module('org.bonitasoft.features.admin.processes.details.actorMapping', [
     'ui.bootstrap',
-    'org.bonitasoft.common.resources',
-    'org.bonitasoft.common.filters.stringTemplater',
+    'org.kireibpm.common.resources',
+    'org.kireibpm.common.filters.stringTemplater',
     'org.bonitasoft.common.i18n',
     'org.bonitasoft.features.admin.mappings',
     'org.bonitasoft.services.topurl'

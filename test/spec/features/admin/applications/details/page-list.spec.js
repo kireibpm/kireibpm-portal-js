@@ -639,7 +639,7 @@
       var createController, scope, application, customPageAPI, applicationPageAPI, loadRequest, saveRequest, modalInstance = {}, store;
 
 
-      beforeEach(module('org.bonitasoft.features.admin.applications.details.page-list', 'org.bonitasoft.common.resources.store'));
+      beforeEach(module('org.bonitasoft.features.admin.applications.details.page-list', 'org.kireibpm.common.resources.store'));
 
       beforeEach(inject(function ($controller, $rootScope, $q, $injector) {
 

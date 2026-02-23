@@ -1,10 +1,9 @@
 (function() {
   'use strict';
 
-  angular.module('org.bonitasoft.common.resources', [
+  angular.module('org.kireibpm.common.resources', [
     'ngResource',
-    'ui.bootstrap.modal',
-    'org.bonitasoft.common.i18n'
+    'ui.bootstrap.modal'
   ]);
 
 })();

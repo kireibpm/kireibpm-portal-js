@@ -9,7 +9,7 @@
       'angularFileUpload',
       'ui.bootstrap',
       'org.bonitasoft.common.moment',
-      'org.bonitasoft.common.resources'
+      'org.kireibpm.common.resources'
     ]);
 
 })();

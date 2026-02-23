@@ -22,7 +22,7 @@
    * list params
    */
   angular.module('org.bonitasoft.features.admin.processes.details.params', [
-    'org.bonitasoft.common.resources',
+    'org.kireibpm.common.resources',
     'org.bonitasoft.service.features',
     'xeditable',
     'org.bonitasoft.common.i18n'

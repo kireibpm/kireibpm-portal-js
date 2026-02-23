@@ -19,7 +19,7 @@
   /**
   * this allows to bypass i18n call to translation
   */
-  angular.module('org.bonitasoft.common.resources').factory('i18nAPI', function(){
+  angular.module('org.kireibpm.common.resources').factory('i18nAPI', function(){
     return {
       query: function() {
         return {

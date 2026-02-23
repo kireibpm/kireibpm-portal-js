@@ -21,7 +21,7 @@
     'ui.bootstrap',
     'angular-growl',
     'org.bonitasoft.service.features',
-    'org.bonitasoft.common.resources.store'
+    'org.kireibpm.common.resources.store'
   ])
     .controller('ProcessConnectorsCtrl', function($scope, process, FeatureManager, processConnectors) {
       var vm = this;

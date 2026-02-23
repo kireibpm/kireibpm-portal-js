@@ -61,7 +61,7 @@
     return deferred.promise;
   };
 
-  angular.module('org.bonitasoft.common.resources.store', ['org.bonitasoft.common.resources'])
+  angular.module('org.kireibpm.common.resources.store', ['org.kireibpm.common.resources'])
     .service('store', ['$q', Store]);
 })();
 

@@ -21,8 +21,8 @@
     'ui.bootstrap',
     'org.bonitasoft.common.directives.bootstrap-form-control',
     'org.bonitasoft.common.directives.urlified',
-    'org.bonitasoft.common.resources',
-    'org.bonitasoft.common.resources.store',
+    'org.kireibpm.common.resources',
+    'org.kireibpm.common.resources.store',
     'org.bonitasoft.common.i18n'
   ])
     .controller('addApplicationCtrl', ['$scope', 'applicationAPI', 'profileAPI', 'customPageAPI', '$modalInstance', 'application', 'store', 'i18nMsg', 'i18nService',

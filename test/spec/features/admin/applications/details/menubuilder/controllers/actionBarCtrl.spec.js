@@ -86,7 +86,7 @@
     });
 
     beforeEach(module('org.bonitasoft.features.admin.applications.edit'));
-    beforeEach(module('org.bonitasoft.common.resources'));
+    beforeEach(module('org.kireibpm.common.resources'));
     beforeEach(module('org.bonitasoft.features.admin.applications.details'));
 
     beforeEach(function () {
