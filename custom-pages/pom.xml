@@ -3,7 +3,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>org.bonitasoft.web.page</groupId>
+    <groupId>org.kireibpm.web.page</groupId>
     <artifactId>custom-pages</artifactId>
     <version>10.1.0</version>
     <packaging>pom</packaging>
@@ -55,7 +55,7 @@
 
     <dependencies>
         <dependency>
-            <groupId>org.bonitasoft.web</groupId>
+            <groupId>org.kireibpm.web</groupId>
             <artifactId>bonita-portal-js</artifactId>
             <version>${project.version}</version>
             <classifier>app</classifier>
