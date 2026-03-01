@@ -17,15 +17,15 @@
 (function() {
   'use strict';
   /**
-   * org.bonitasoft.features.admin.processes.details.params Module
+   * org.kireibpm.features.admin.processes.details.params Module
    *
    * list params
    */
-  angular.module('org.bonitasoft.features.admin.processes.details.params', [
+  angular.module('org.kireibpm.features.admin.processes.details.params', [
     'org.kireibpm.common.resources',
-    'org.bonitasoft.service.features',
+    'org.kireibpm.service.features',
     'xeditable',
-    'org.bonitasoft.common.i18n'
+    'org.kireibpm.common.i18n'
   ]).constant('TYPE_ERROR_MESSAGE', {
     'java.lang.Boolean': {
       message: 'processDetails.params.control.boolean',

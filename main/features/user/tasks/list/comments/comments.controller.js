@@ -2,7 +2,7 @@
   'use strict';
 
   angular
-    .module('org.bonitasoft.features.user.tasks.list.comments')
+    .module('org.kireibpm.features.user.tasks.list.comments')
     .controller('UserTaskListCommentsCtrl', UserTaskListCommentsCtrl);
 
   function UserTaskListCommentsCtrl(commentsService, taskListStore, ngToast, gettextCatalog, $scope) {

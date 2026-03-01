@@ -19,7 +19,7 @@
   describe('actorMapping module', function() {
     var scope, actorMappingCtrl, process, modal, growl, controller, log, actorMemberAPI, q, processActors, ActorMappingService, actorMapping1, actorMapping2;
 
-    beforeEach(module('org.bonitasoft.features.admin.processes.details.actorMapping'));
+    beforeEach(module('org.kireibpm.features.admin.processes.details.actorMapping'));
 
     beforeEach(function() {
 

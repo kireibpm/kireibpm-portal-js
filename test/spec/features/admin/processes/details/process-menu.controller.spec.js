@@ -7,7 +7,7 @@
   describe('processMenuCtrl', function () {
     var menu, process;
 
-    beforeEach(module('org.bonitasoft.features.admin.processes.details'));
+    beforeEach(module('org.kireibpm.features.admin.processes.details'));
 
     beforeEach(inject(function ($rootScope, $compile, $controller, $q, ProcessMoreDetailsResolveService) {
       jasmine.clock().install();

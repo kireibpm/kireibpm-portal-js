@@ -17,11 +17,11 @@
 (function () {
   'use strict';
 
-  angular.module('org.bonitasoft.features.admin.applications.delete',
+  angular.module('org.kireibpm.features.admin.applications.delete',
     [
       'ui.bootstrap',
       'org.kireibpm.common.resources',
-      'org.bonitasoft.common.i18n'
+      'org.kireibpm.common.i18n'
     ])
     .controller('deleteApplicationCtrl', ['$scope', 'applicationAPI', '$modalInstance', 'application', 'i18nService',
       function ($scope, applicationAPI, $modalInstance, application, i18nService) {

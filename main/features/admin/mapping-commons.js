@@ -17,11 +17,11 @@
 (function() {
   'use strict';
   /**
-   * org.bonitasoft.features.admin.mappings Module
+   * org.kireibpm.features.admin.mappings Module
    *
    * defines properties shared between mapping features (actors and process manager currently)
    */
-  angular.module('org.bonitasoft.features.admin.mappings', ['org.bonitasoft.common.i18n',
+  angular.module('org.kireibpm.features.admin.mappings', ['org.kireibpm.common.i18n',
     'org.kireibpm.common.resources.store', 'ngSanitize'])
     .value('MAPPING_PROFILES', {
       USER: 'USER',

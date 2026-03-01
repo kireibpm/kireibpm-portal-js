@@ -24,7 +24,7 @@
   }
 
   angular
-    .module('org.bonitasoft.portal')
+    .module('org.kireibpm.portal')
     .provider('bonita', function() {
       this.stateResolve = {
         /* @ngInject */

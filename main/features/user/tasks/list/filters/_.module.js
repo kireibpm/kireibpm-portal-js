@@ -2,7 +2,7 @@
 
   'use strict';
 
-  angular.module('org.bonitasoft.features.user.tasks.filters', [
+  angular.module('org.kireibpm.features.user.tasks.filters', [
     'ui.bootstrap.buttons',
     'gettext'
   ]);

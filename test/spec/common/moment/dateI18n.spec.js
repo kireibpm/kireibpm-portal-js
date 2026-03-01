@@ -20,7 +20,7 @@ describe('dateI18n filter', function() {
 
   var window, dateI18nFilter, moment;
 
-  beforeEach(module('org.bonitasoft.common.moment'));
+  beforeEach(module('org.kireibpm.common.moment'));
 
   beforeEach(inject(function(_dateI18nFilter_, _$window_, _moment_) {
     dateI18nFilter = _dateI18nFilter_;

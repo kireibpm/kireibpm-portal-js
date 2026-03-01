@@ -17,13 +17,13 @@
 (function() {
   'use strict';
 
-  angular.module('org.bonitasoft.features.admin.processes.details.actorMapping', [
+  angular.module('org.kireibpm.features.admin.processes.details.actorMapping', [
     'ui.bootstrap',
     'org.kireibpm.common.resources',
     'org.kireibpm.common.filters.stringTemplater',
-    'org.bonitasoft.common.i18n',
-    'org.bonitasoft.features.admin.mappings',
-    'org.bonitasoft.services.topurl'
+    'org.kireibpm.common.i18n',
+    'org.kireibpm.features.admin.mappings',
+    'org.kireibpm.services.topurl'
   ])
     .constant('MEMBERS_PER_CELL', 5)
     .service('ActorMappingService', function(actorMemberAPI, MEMBERS_PER_CELL, $q) {

@@ -21,7 +21,7 @@
 
     var modalInstance, importApplication, loadRequest, createCtrl, scope;
 
-    beforeEach(module('org.bonitasoft.features.admin.applications', 'org.bonitasoft.portalTemplates'));
+    beforeEach(module('org.kireibpm.features.admin.applications', 'org.kireibpm.portalTemplates'));
 
     beforeEach(inject(function($controller, _importApplication_, $q, $rootScope) {
 

@@ -2,7 +2,7 @@
   'use strict';
 
   angular
-    .module('org.bonitasoft.features.admin.organisation.users')
+    .module('org.kireibpm.features.admin.organisation.users')
     .directive('boManagerField', boManagerField);
 
   function boManagerField() {

@@ -12,7 +12,7 @@
    * - error : the message content will start with error: and contains an i18n error key
    */
   angular
-    .module('org.bonitasoft.features.user.tasks.ui.iframe.spy', [])
+    .module('org.kireibpm.features.user.tasks.ui.iframe.spy', [])
     .directive('formSpy', ['$window', '$timeout', function($window, $timeout){
       return {
         scope: {

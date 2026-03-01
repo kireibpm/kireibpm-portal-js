@@ -19,7 +19,7 @@
   describe('ProcessProblemResolutionService', function() {
     var processProblemResolutionService;
 
-    beforeEach(module('org.bonitasoft.service.process.resolution'));
+    beforeEach(module('org.kireibpm.service.process.resolution'));
 
     beforeEach(function() {
 

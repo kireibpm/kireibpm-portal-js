@@ -434,7 +434,7 @@ module.exports = function (grunt) {
     html2js: {
       options: {
         base:'main/',
-        module:'org.bonitasoft.portalTemplates',
+        module:'org.kireibpm.portalTemplates',
         useStrict: true,
         rename: function (moduleName) {
           return moduleName.replace('features/', 'portalTemplates/');

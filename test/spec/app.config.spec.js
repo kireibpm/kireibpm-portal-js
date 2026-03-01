@@ -27,10 +27,10 @@
           stateFunction.and.returnValue($stateProvider);
         });
       module('ui.router.dummy');
-      angular.module('org.bonitasoft.portal').config(function(bonitaProvider) {
+      angular.module('org.kireibpm.portal').config(function(bonitaProvider) {
         bProvider = bonitaProvider;
       });
-      module('org.bonitasoft.portal', function($provide) {
+      module('org.kireibpm.portal', function($provide) {
         i18nService = {
           translationsLoadPromise: {}
         };

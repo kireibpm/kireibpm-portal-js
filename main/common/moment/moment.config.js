@@ -3,7 +3,7 @@
   'use strict';
 
   angular
-      .module('org.bonitasoft.common.moment')
+      .module('org.kireibpm.common.moment')
       .run(configMomentLocale);
 
   function configMomentLocale(moment, locale) {

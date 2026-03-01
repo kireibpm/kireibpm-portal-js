@@ -1,7 +1,7 @@
 /* jshint camelcase: false */
 'use strict';
 
-describe('module org.bonitasoft.features.user.tasks.list.table', function() {
+describe('module org.kireibpm.features.user.tasks.list.table', function() {
 
   var mockUser = {user_id:1, user_name:'test'};
   var mockTasks = [
@@ -13,10 +13,10 @@ describe('module org.bonitasoft.features.user.tasks.list.table', function() {
   ];
 
 
-  beforeEach(module('org.bonitasoft.features.user.tasks.list.table'));
-  beforeEach(module('org.bonitasoft.portalTemplates'));
+  beforeEach(module('org.kireibpm.features.user.tasks.list.table'));
+  beforeEach(module('org.kireibpm.portalTemplates'));
   beforeEach(module('ui.bootstrap.tpls'));
-  beforeEach(module('org.bonitasoft.templates'));
+  beforeEach(module('org.kireibpm.templates'));
 
   describe('task-list directive', function() {
     var element;

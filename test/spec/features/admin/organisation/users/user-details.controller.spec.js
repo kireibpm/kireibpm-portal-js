@@ -5,7 +5,7 @@
 
     let controller, scope, userAPI, professionalDataAPI, personalDataAPI, growl, $q, $timeout, $state, stateParamsUserId;
 
-    beforeEach(module('org.bonitasoft.features.admin.organisation.users'));
+    beforeEach(module('org.kireibpm.features.admin.organisation.users'));
 
     beforeEach(inject(function ($controller, $rootScope, _$q_, _$timeout_) {
       $q = _$q_;

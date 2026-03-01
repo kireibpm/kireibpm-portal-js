@@ -17,13 +17,13 @@
 (function() {
   'use strict';
   /**
-   * org.bonitasoft.service.features Module
+   * org.kireibpm.service.features Module
    *
    * Description
    */
   var featuresList = [];
 
-  angular.module('org.bonitasoft.service.features', [
+  angular.module('org.kireibpm.service.features', [
     'org.kireibpm.common.resources.store'
   ]).constant('FEATURES', {
     monitoring : 'PROCESS_MONITORING',

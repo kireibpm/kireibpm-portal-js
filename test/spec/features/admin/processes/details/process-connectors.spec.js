@@ -19,7 +19,7 @@
   describe('ProcessInformationCtrl', function() {
     var scope, processConnectorsCtrl, connectors, featureManager, controller, process;
 
-    beforeEach(module('org.bonitasoft.features.admin.processes.details.processConnectors'));
+    beforeEach(module('org.kireibpm.features.admin.processes.details.processConnectors'));
 
     beforeEach(inject(function($rootScope, $controller) {
       scope = $rootScope.$new();

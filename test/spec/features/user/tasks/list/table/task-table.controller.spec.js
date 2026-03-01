@@ -15,7 +15,7 @@ describe('User TaskList Controller', function() {
     {id: 5, name: 'task5', assigned_id: '', selected: true}
   ];
 
-  beforeEach(module('org.bonitasoft.features.user.tasks.list.table'));
+  beforeEach(module('org.kireibpm.features.user.tasks.list.table'));
 
   beforeEach(inject(function($injector) {
     var $rootScope = $injector.get('$rootScope');

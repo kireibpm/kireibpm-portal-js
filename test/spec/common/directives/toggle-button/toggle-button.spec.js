@@ -17,7 +17,7 @@
 describe('toggle/switch Button', function () {
   'use strict';
 
-  beforeEach(module('org.bonitasoft.common.directives.toggleButton'));
+  beforeEach(module('org.kireibpm.common.directives.toggleButton'));
 
   it('should call change enabled value to true when element is clicked', inject(function ($compile, $rootScope) {
     var scope = $rootScope.$new();

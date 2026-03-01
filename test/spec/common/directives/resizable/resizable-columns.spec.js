@@ -20,7 +20,7 @@
 
     var scope;
 
-    beforeEach(module('org.bonitasoft.common.table.resizable'));
+    beforeEach(module('org.kireibpm.common.table.resizable'));
 
     beforeEach(inject(function ($rootScope) {
       scope = $rootScope.$new();

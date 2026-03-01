@@ -17,8 +17,8 @@
 (function () {
   'use strict';
 
-  angular.module('org.bonitasoft.features.user.tasks', [
-    'org.bonitasoft.features.user.tasks.list',
+  angular.module('org.kireibpm.features.user.tasks', [
+    'org.kireibpm.features.user.tasks.list',
     'gettext'
   ]);
 })();

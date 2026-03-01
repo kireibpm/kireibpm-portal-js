@@ -17,13 +17,13 @@
 (function () {
   'use strict';
 
-  angular.module('org.bonitasoft.features.admin.applications.edit', [
+  angular.module('org.kireibpm.features.admin.applications.edit', [
     'ui.bootstrap',
-    'org.bonitasoft.common.directives.bootstrap-form-control',
-    'org.bonitasoft.common.directives.urlified',
+    'org.kireibpm.common.directives.bootstrap-form-control',
+    'org.kireibpm.common.directives.urlified',
     'org.kireibpm.common.resources',
     'org.kireibpm.common.resources.store',
-    'org.bonitasoft.common.i18n'
+    'org.kireibpm.common.i18n'
   ])
     .controller('addApplicationCtrl', ['$scope', 'applicationAPI', 'profileAPI', 'customPageAPI', '$modalInstance', 'application', 'store', 'i18nMsg', 'i18nService',
       function ($scope, applicationAPI, profileAPI, customPageAPI, $modalInstance, application, store, i18nMsg, i18nService) {

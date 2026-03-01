@@ -17,10 +17,10 @@
 (function() {
   'use strict';
 
-  angular.module('org.bonitasoft.features.admin.processes.details.processConnectors', [
+  angular.module('org.kireibpm.features.admin.processes.details.processConnectors', [
     'ui.bootstrap',
     'angular-growl',
-    'org.bonitasoft.service.features',
+    'org.kireibpm.service.features',
     'org.kireibpm.common.resources.store'
   ])
     .controller('ProcessConnectorsCtrl', function($scope, process, FeatureManager, processConnectors) {

@@ -17,11 +17,11 @@
 (function() {
   'use strict';
   /**
-   * org.bonitasoft.service.process.errorMessage Module
+   * org.kireibpm.service.process.errorMessage Module
    *
    * Description
    */
-  angular.module('org.bonitasoft.service.process.resolution', ['org.bonitasoft.common.i18n'])
+  angular.module('org.kireibpm.service.process.resolution', ['org.kireibpm.common.i18n'])
   .value('ProcessResolutionProblemItems', {
     actor: 'processDetails.problemResolution.message.actor',
     connector: 'processDetails.problemResolution.message.connector',

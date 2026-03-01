@@ -17,8 +17,8 @@
       fileUploader, gettext, modal, modalOpenDeferred, modalInstance, featureManager,
       featureAPI, bonitaVersion;
 
-    beforeEach(module('org.bonitasoft.service.features'));
-    beforeEach(module('org.bonitasoft.features.admin.bdm'));
+    beforeEach(module('org.kireibpm.service.features'));
+    beforeEach(module('org.kireibpm.features.admin.bdm'));
 
     beforeEach(function () {
 

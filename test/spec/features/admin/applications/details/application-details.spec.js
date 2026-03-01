@@ -56,7 +56,7 @@
 
     var ctrl, scope, applicationAPI, modal, store, $httpBackend, $q;
 
-    beforeEach(module('org.bonitasoft.features.admin.applications.details', 'org.bonitasoft.services.topurl'));
+    beforeEach(module('org.kireibpm.features.admin.applications.details', 'org.kireibpm.services.topurl'));
 
     beforeEach(inject(function ($controller, $injector, $rootScope, manageTopUrl, _$q_) {
 
@@ -209,7 +209,7 @@
 
     var ctrl, scope, applicationAPI, modal, store, $httpBackend, $q, $state;
 
-    beforeEach(module('org.bonitasoft.features.admin.applications.details', 'org.bonitasoft.services.topurl'));
+    beforeEach(module('org.kireibpm.features.admin.applications.details', 'org.kireibpm.services.topurl'));
 
     beforeEach(inject(function ($controller, $injector, $rootScope, manageTopUrl, _$q_) {
 
@@ -286,7 +286,7 @@
       $window,
       manageTopUrl;
 
-    beforeEach(module('org.bonitasoft.features.admin.applications.details', 'org.bonitasoft.services.topurl'));
+    beforeEach(module('org.kireibpm.features.admin.applications.details', 'org.kireibpm.services.topurl'));
 
     beforeEach(inject(function($injector, $rootScope) {
       $compile = $injector.get('$compile');

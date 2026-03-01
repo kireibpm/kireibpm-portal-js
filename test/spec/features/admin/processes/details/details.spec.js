@@ -23,7 +23,7 @@
         processConnectorAPI, store, modal, processResolutionProblems, processMoreDetailsResolveService,
         processProblemResolutionService, growl, manageTopUrl, tokenExtensionService, $window;
 
-      beforeEach(module('org.bonitasoft.features.admin.processes.details'));
+      beforeEach(module('org.kireibpm.features.admin.processes.details'));
 
       beforeEach(function () {
         processAPI = jasmine.createSpyObj('processAPI', ['get', 'update', 'delete']);

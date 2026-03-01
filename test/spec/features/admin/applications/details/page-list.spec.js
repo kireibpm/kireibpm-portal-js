@@ -42,7 +42,7 @@
 
   describe('Module page list', function () {
 
-    beforeEach(module('org.bonitasoft.features.admin.applications.details.page-list'));
+    beforeEach(module('org.kireibpm.features.admin.applications.details.page-list'));
 
 
     describe('Factory pageModel', function () {
@@ -315,7 +315,7 @@
         loadRequest,
         modal;
 
-      beforeEach(module('org.bonitasoft.features.admin.applications.details.page-list'));
+      beforeEach(module('org.kireibpm.features.admin.applications.details.page-list'));
 
       beforeEach(inject(function ($controller, $rootScope, $injector, $q) {
 
@@ -517,7 +517,7 @@
         applicationPageAPI,
         store;
 
-      beforeEach(module('org.bonitasoft.features.admin.applications.details.page-list'));
+      beforeEach(module('org.kireibpm.features.admin.applications.details.page-list'));
 
       beforeEach(inject(function ($controller, $rootScope, $injector, $q) {
 
@@ -639,7 +639,7 @@
       var createController, scope, application, customPageAPI, applicationPageAPI, loadRequest, saveRequest, modalInstance = {}, store;
 
 
-      beforeEach(module('org.bonitasoft.features.admin.applications.details.page-list', 'org.kireibpm.common.resources.store'));
+      beforeEach(module('org.kireibpm.features.admin.applications.details.page-list', 'org.kireibpm.common.resources.store'));
 
       beforeEach(inject(function ($controller, $rootScope, $q, $injector) {
 

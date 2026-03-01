@@ -17,5 +17,5 @@
 (function () {
   'use strict';
 
-  angular.module('org.bonitasoft.common.directives', []);
+  angular.module('org.kireibpm.common.directives', []);
 })();

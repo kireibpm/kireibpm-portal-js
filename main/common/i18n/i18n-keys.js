@@ -3,7 +3,7 @@
   'use strict';
 
   angular
-    .module('org.bonitasoft.common.i18n')
+    .module('org.kireibpm.common.i18n')
     .value('I18N_KEYS', {})
     .run(function(I18N_KEYS, gettext) {
       I18N_KEYS['caselist.casesStates.active.title'] = gettext('Open cases');

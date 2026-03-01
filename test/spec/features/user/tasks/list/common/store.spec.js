@@ -75,7 +75,7 @@ describe('taskListStore', function() {
     }
   ];
 
-  beforeEach(module('org.bonitasoft.features.user.tasks.app.store'));
+  beforeEach(module('org.kireibpm.features.user.tasks.app.store'));
 
   beforeEach(inject(function($injector) {
     store = $injector.get('taskListStore');

@@ -24,7 +24,7 @@
   var actorsMappingStateName = 'bonita.processesDetails.actorsMapping';
   /*eslint "angular/ng_di":0*/
   angular
-    .module('org.bonitasoft.features.admin.processes.details')
+    .module('org.kireibpm.features.admin.processes.details')
     .value('menuContent', [])
     .config(function ($provide) {
       $provide.decorator('menuContent', function ($delegate, gettext) {

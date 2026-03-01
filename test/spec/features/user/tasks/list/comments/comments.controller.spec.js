@@ -6,7 +6,7 @@
 
     let taskListStore, controller, commentsService, $q, $rootScope, ngToast;
 
-    beforeEach(module('org.bonitasoft.features.user.tasks.list.comments'));
+    beforeEach(module('org.kireibpm.features.user.tasks.list.comments'));
 
     beforeEach(inject(function(_taskListStore_, $controller, _commentsService_, _$q_, _$rootScope_, _ngToast_) {
       taskListStore = _taskListStore_;

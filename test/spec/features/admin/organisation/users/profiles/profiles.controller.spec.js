@@ -6,7 +6,7 @@
 
     let controller, scope, $modal, membershipAPI, growl, $q, user, $state;
 
-    beforeEach(module('org.bonitasoft.features.admin.organisation.users'));
+    beforeEach(module('org.kireibpm.features.admin.organisation.users'));
 
     beforeEach(inject(function ($controller, $rootScope, _$q_, _$modal_) {
       $q = _$q_;
@@ -107,10 +107,10 @@
       let error = {
         status: 403,
         data: {
-          exception: 'class org.bonitasoft.web.toolkit.client.common.exception.api.APIForbiddenException',
+          exception: 'class org.kireibpm.web.toolkit.client.common.exception.api.APIForbiddenException',
           message: 'This membership is already added to user',
           cause: {
-            exception: 'class org.bonitasoft.engine.exception.AlreadyExistsException',
+            exception: 'class org.kireibpm.engine.exception.AlreadyExistsException',
             message: 'USERNAME=walter.bates | A userMembership with userId \u00224\u0022, groupId \u00229\u0022 and roleId \u00221\u0022 already exists'
           },
           api: 'identity', 'resource': 'membership'

@@ -18,7 +18,7 @@
   'use strict';
   describe('mapping-commons', function() {
     var mappingService, i18nService, userAPI, groupAPI, roleAPI, store, actorMemberAPI, q, scope;
-    beforeEach(module('org.bonitasoft.features.admin.mappings'));
+    beforeEach(module('org.kireibpm.features.admin.mappings'));
     beforeEach(inject(function(MappingService, _i18nService_, _userAPI_, _groupAPI_, _roleAPI_, _store_, _actorMemberAPI_, $q, $rootScope) {
       mappingService = MappingService;
       i18nService = _i18nService_;

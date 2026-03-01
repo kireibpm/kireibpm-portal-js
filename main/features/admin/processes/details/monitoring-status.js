@@ -9,12 +9,12 @@
 (function() {
   'use strict';
 
-  angular.module('org.bonitasoft.features.admin.processes.details.monitoringStatus', [
-    'org.bonitasoft.common.i18n',
+  angular.module('org.kireibpm.features.admin.processes.details.monitoringStatus', [
+    'org.kireibpm.common.i18n',
     'ui.bootstrap',
-    'org.bonitasoft.service.token',
-    'org.bonitasoft.common.directives.bonitaHref',
-    'org.bonitasoft.services.topurl'
+    'org.kireibpm.service.token',
+    'org.kireibpm.common.directives.bonitaHref',
+    'org.kireibpm.services.topurl'
   ])
     .directive('monitoringStatus', function() {
       return {

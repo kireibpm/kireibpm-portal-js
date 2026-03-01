@@ -14,7 +14,7 @@
 
     var addBDMPopupCtrl, scope, fileUploader, gettext, modalInstance, bonitaVersion;
 
-    beforeEach(module('org.bonitasoft.features.admin.bdm'));
+    beforeEach(module('org.kireibpm.features.admin.bdm'));
 
     beforeEach(inject(function ($controller, $rootScope, FileUploader, _gettext_) {
       fileUploader = FileUploader;

@@ -5,7 +5,7 @@
 
     var element, scope;
 
-    beforeEach(module('org.bonitasoft.features.user.tasks.list.comments', 'org.bonitasoft.portalTemplates'));
+    beforeEach(module('org.kireibpm.features.user.tasks.list.comments', 'org.kireibpm.portalTemplates'));
 
     beforeEach(inject(($compile, $rootScope, $httpBackend) => {
       scope = $rootScope.$new();

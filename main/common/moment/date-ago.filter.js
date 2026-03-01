@@ -18,7 +18,7 @@
   'use strict';
 
   angular
-    .module('org.bonitasoft.common.moment')
+    .module('org.kireibpm.common.moment')
     .filter('dateAgo', dateAgoFilter);
 
   function dateAgoFilter(moment) {

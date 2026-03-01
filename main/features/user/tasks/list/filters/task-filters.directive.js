@@ -12,7 +12,7 @@
    * {function} filterChange  an event handler triggered when filter change
    */
   angular
-    .module('org.bonitasoft.features.user.tasks.filters')
+    .module('org.kireibpm.features.user.tasks.filters')
     .directive('taskFilters', taskFilters);
 
   function taskFilters() {

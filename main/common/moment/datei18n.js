@@ -17,7 +17,7 @@
 (function() {
   'use strict';
 
-  angular.module('org.bonitasoft.common.moment')
+  angular.module('org.kireibpm.common.moment')
 
   /**
    * @deprecated Use moment filter instead

@@ -16,12 +16,12 @@
 (function() {
   'use strict';
 
-  angular.module('org.bonitasoft.features.admin', [
-    'org.bonitasoft.features.admin.processes',
-    'org.bonitasoft.features.admin.applications',
-    'org.bonitasoft.features.admin.organisation',
-    'org.bonitasoft.features.admin.bdm',
-    'org.bonitasoft.common.utils.filters'
+  angular.module('org.kireibpm.features.admin', [
+    'org.kireibpm.features.admin.processes',
+    'org.kireibpm.features.admin.applications',
+    'org.kireibpm.features.admin.organisation',
+    'org.kireibpm.features.admin.bdm',
+    'org.kireibpm.common.utils.filters'
   ]);
 
 })();

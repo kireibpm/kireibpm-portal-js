@@ -11,7 +11,7 @@
    */
 
   angular
-    .module('org.bonitasoft.features.user.tasks.details')
+    .module('org.kireibpm.features.user.tasks.details')
     .directive('noForm', noFormDirective);
 
   function noFormDirective($window, taskListStore, userTaskAPI, humanTaskAPI, commentAPI, ngToast, gettextCatalog) {

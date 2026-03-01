@@ -19,7 +19,7 @@ describe('goThroughPortal', function () {
 
   var manageTopUrl, compile;
 
-  beforeEach(module('org.bonitasoft.common.directives.bonitaHref'));
+  beforeEach(module('org.kireibpm.common.directives.bonitaHref'));
 
   beforeEach(function () {
     inject(function ($rootScope, $compile, _manageTopUrl_) {

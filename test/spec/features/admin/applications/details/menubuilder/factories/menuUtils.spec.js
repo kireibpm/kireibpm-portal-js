@@ -20,7 +20,7 @@
   describe('Factory: utils', function () {
 
     var factory = {};
-    beforeEach(module('org.bonitasoft.features.admin.applications.details'));
+    beforeEach(module('org.kireibpm.features.admin.applications.details'));
 
     beforeEach(inject(function ($injector) {
       factory = $injector.get('menuUtils');

@@ -17,13 +17,13 @@
 (function () {
   'use strict';
 
-  angular.module('org.bonitasoft.features.admin.processes.details.information', [
-    'org.bonitasoft.common.filters.date.parser',
+  angular.module('org.kireibpm.features.admin.processes.details.information', [
+    'org.kireibpm.common.filters.date.parser',
     'ui.bootstrap',
     'angular-growl',
     'org.kireibpm.common.resources.store',
-    'org.bonitasoft.features.admin.processes.details.information.categories',
-    'org.bonitasoft.common.i18n'
+    'org.kireibpm.features.admin.processes.details.information.categories',
+    'org.kireibpm.common.i18n'
   ])
     .controller('ProcessInformationCtrl', ProcessInformationCtrl);
 

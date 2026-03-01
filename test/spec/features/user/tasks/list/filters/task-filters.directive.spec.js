@@ -1,8 +1,8 @@
 'use strict';
 describe('module tasks.filters', function(){
 
-  beforeEach(module('org.bonitasoft.features.user.tasks.filters'));
-  beforeEach(module('org.bonitasoft.portalTemplates'));
+  beforeEach(module('org.kireibpm.features.user.tasks.filters'));
+  beforeEach(module('org.kireibpm.portalTemplates'));
 
 
   describe('task-filter directive', function(){

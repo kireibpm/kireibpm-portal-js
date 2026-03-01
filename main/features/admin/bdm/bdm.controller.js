@@ -10,7 +10,7 @@
   'use strict';
 
   angular
-    .module('org.bonitasoft.features.admin.bdm')
+    .module('org.kireibpm.features.admin.bdm')
     .controller('bdmCtrl', bdmCtrl);
 
   function bdmCtrl(maintenanceAPI, sessionAPI, bdmAPI, gettext, $modal, FeatureManager, $injector, $timeout) {

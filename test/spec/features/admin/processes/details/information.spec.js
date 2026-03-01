@@ -19,7 +19,7 @@
   describe('ProcessInformationCtrl', function(){
     var scope, controller, processInformationCtrl, process, categories, q, growl, log, store, categoryAPI, modal;
 
-    beforeEach(module('org.bonitasoft.features.admin.processes.details.information'));
+    beforeEach(module('org.kireibpm.features.admin.processes.details.information'));
 
     beforeEach(inject(function($rootScope, $controller, $q, _growl_, $log,  _store_, _categoryAPI_, _$modal_) {
       scope = $rootScope.$new();

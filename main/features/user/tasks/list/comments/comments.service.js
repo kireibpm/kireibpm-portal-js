@@ -3,7 +3,7 @@
   'use strict';
 
   angular
-    .module('org.bonitasoft.features.user.tasks.list.comments')
+    .module('org.kireibpm.features.user.tasks.list.comments')
     .service('commentsService', commentsService);
 
   function commentsService($q, commentAPI, archivedCommentAPI) {

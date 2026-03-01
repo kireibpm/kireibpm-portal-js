@@ -5,7 +5,7 @@
 
     let element, scope;
 
-    beforeEach(module('org.bonitasoft.features.admin.organisation.users', 'org.bonitasoft.templates'));
+    beforeEach(module('org.kireibpm.features.admin.organisation.users', 'org.kireibpm.templates'));
 
     beforeEach(inject(function ($compile, $rootScope) {
       scope = $rootScope.$new();

@@ -20,7 +20,7 @@ describe('Factory i18nMsg', function() {
 
   var factory;
 
-  beforeEach(module('org.bonitasoft.common.i18n'));
+  beforeEach(module('org.kireibpm.common.i18n'));
 
   beforeEach(inject(function ($injector) {
     factory = $injector.get('i18nMsg');

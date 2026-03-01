@@ -19,8 +19,8 @@ describe('task-details directive', () => {
 
   //var FORM_URL = 'http://form.url';
 
-  beforeEach(module('org.bonitasoft.features.user.tasks.details'));
-  beforeEach(module('org.bonitasoft.portalTemplates'));
+  beforeEach(module('org.kireibpm.features.user.tasks.details'));
+  beforeEach(module('org.kireibpm.portalTemplates'));
   beforeEach(module('ui.bootstrap.tpls'));
 
   beforeEach(inject(function($injector, $state) {

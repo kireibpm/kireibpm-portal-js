@@ -3,7 +3,7 @@ describe('date-parser', function() {
 
   var dateParser;
 
-  beforeEach(module('org.bonitasoft.common.filters.date.parser'));
+  beforeEach(module('org.kireibpm.common.filters.date.parser'));
 
   beforeEach(inject(function(_dateParser_) {
     dateParser = _dateParser_;

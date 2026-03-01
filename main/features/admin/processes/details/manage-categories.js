@@ -17,7 +17,7 @@
 (function () {
   'use strict';
 
-  angular.module('org.bonitasoft.features.admin.processes.details.information.categories', [
+  angular.module('org.kireibpm.features.admin.processes.details.information.categories', [
     'ui.bootstrap',
     'org.kireibpm.common.resources.store',
     'angular-growl',

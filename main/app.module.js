@@ -2,32 +2,32 @@
 
   'use strict';
 
-  angular.module('org.bonitasoft.portal', [
+  angular.module('org.kireibpm.portal', [
     'ngCookies',
     'gettext',
     'ui.router',
     'angular-growl',
-    'org.bonitasoft.service.features',
-    'org.bonitasoft.common.i18n',
+    'org.kireibpm.service.features',
+    'org.kireibpm.common.i18n',
     'org.kireibpm.common.resources',
-    'org.bonitasoft.common.table.resizable',
+    'org.kireibpm.common.table.resizable',
     'org.kireibpm.common.filters.stringTemplater',
-    'org.bonitasoft.services.topurl',
+    'org.kireibpm.services.topurl',
     'ui.bootstrap',
     'ngAnimate',
-    'org.bonitasoft.bonitable',
-    'org.bonitasoft.bonitable.selectable',
-    'org.bonitasoft.bonitable.repeatable',
-    'org.bonitasoft.bonitable.sortable',
-    'org.bonitasoft.bonitable.storable',
-    'org.bonitasoft.bonitable.settings',
-    'org.bonitasoft.templates',
+    'org.kireibpm.bonitable',
+    'org.kireibpm.bonitable.selectable',
+    'org.kireibpm.bonitable.repeatable',
+    'org.kireibpm.bonitable.sortable',
+    'org.kireibpm.bonitable.storable',
+    'org.kireibpm.bonitable.settings',
+    'org.kireibpm.templates',
     'as.sortable',
-    'org.bonitasoft.common.filters.date.parser',
+    'org.kireibpm.common.filters.date.parser',
     'org.kireibpm.common.resources.store',
-    'org.bonitasoft.common.directives.bonitaHref',
-    'org.bonitasoft.features.admin',
-    'org.bonitasoft.features.user'
+    'org.kireibpm.common.directives.bonitaHref',
+    'org.kireibpm.features.admin',
+    'org.kireibpm.features.user'
   ]);
 
 })();

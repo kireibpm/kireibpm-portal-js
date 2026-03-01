@@ -18,13 +18,13 @@
   'use strict';
 
 
-  angular.module('org.bonitasoft.features.admin.applications.details.page-list', [
+  angular.module('org.kireibpm.features.admin.applications.details.page-list', [
     'ui.bootstrap',
-    'org.bonitasoft.common.directives.bootstrap-form-control',
-    'org.bonitasoft.features.admin.applications.edit',
-    'org.bonitasoft.common.directives.urlified',
+    'org.kireibpm.common.directives.bootstrap-form-control',
+    'org.kireibpm.features.admin.applications.edit',
+    'org.kireibpm.common.directives.urlified',
     'org.kireibpm.common.resources',
-    'org.bonitasoft.common.i18n'
+    'org.kireibpm.common.i18n'
   ])
     .controller('addPageCtrl', function ($scope, customPageAPI, applicationPageAPI, applicationMenuAPI, $modalInstance, application, i18nMsg, store) {
 

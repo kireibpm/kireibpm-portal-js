@@ -2,7 +2,7 @@
 
 describe('moment filter', function() {
 
-  beforeEach(module('org.bonitasoft.common.moment'));
+  beforeEach(module('org.kireibpm.common.moment'));
 
     var dateFilter;
     var momentFilter;

@@ -13,7 +13,7 @@
    *  - {boolean} frame-url   the url of the iframe source.
    */
   angular
-    .module('org.bonitasoft.features.user.tasks.ui.iframe', [])
+    .module('org.kireibpm.features.user.tasks.ui.iframe', [])
     .directive('bonitaIframeViewer', bonitaIframeViewer);
 
   function bonitaIframeViewer() {

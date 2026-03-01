@@ -17,7 +17,7 @@
   'use strict';
 
   angular
-    .module('org.bonitasoft.common.i18n')
+    .module('org.kireibpm.common.i18n')
     .service('i18nService', i18nService);
 
   function i18nService(gettextCatalog, locale, i18nAPI, I18N_KEYS) {

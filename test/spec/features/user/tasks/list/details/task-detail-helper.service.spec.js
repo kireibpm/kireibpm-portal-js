@@ -6,7 +6,7 @@ describe('TaskDetailsHelper service', () => {
   var mockTask = {id: 1, name: 'task1', selected: true, processId: 42, type: 'USER_TASK'};
   var service, $httpBackend, preference;
 
-  beforeEach(module('org.bonitasoft.features.user.tasks.details'));
+  beforeEach(module('org.kireibpm.features.user.tasks.details'));
 
   beforeEach(inject(function($injector, $state) {
     var store = $injector.get('taskListStore');

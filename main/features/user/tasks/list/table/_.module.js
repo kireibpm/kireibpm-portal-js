@@ -3,18 +3,18 @@
   'use strict';
 
   angular
-    .module('org.bonitasoft.features.user.tasks.list.table', [
+    .module('org.kireibpm.features.user.tasks.list.table', [
       'ui.router',
-      'org.bonitasoft.common.moment',
-      'org.bonitasoft.features.user.tasks.app.config',
-      'org.bonitasoft.features.user.tasks.app.pref',
-      'org.bonitasoft.features.user.tasks.app.store',
-      'org.bonitasoft.features.user.tasks.app.priorities',
-      'org.bonitasoft.bonitable',
-      'org.bonitasoft.bonitable.selectable',
-      'org.bonitasoft.bonitable.sortable',
-      'org.bonitasoft.bonitable.repeatable',
-      'org.bonitasoft.bonitable.settings',
+      'org.kireibpm.common.moment',
+      'org.kireibpm.features.user.tasks.app.config',
+      'org.kireibpm.features.user.tasks.app.pref',
+      'org.kireibpm.features.user.tasks.app.store',
+      'org.kireibpm.features.user.tasks.app.priorities',
+      'org.kireibpm.bonitable',
+      'org.kireibpm.bonitable.selectable',
+      'org.kireibpm.bonitable.sortable',
+      'org.kireibpm.bonitable.repeatable',
+      'org.kireibpm.bonitable.settings',
       'ui.focus',
       'common.filters',
       'ui.bootstrap.pagination',

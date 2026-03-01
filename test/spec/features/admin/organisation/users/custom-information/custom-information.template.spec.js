@@ -6,8 +6,8 @@
     let scope, elm;
 
     beforeEach(module(
-      'org.bonitasoft.features.admin.organisation.users',
-      'org.bonitasoft.templates'
+      'org.kireibpm.features.admin.organisation.users',
+      'org.kireibpm.templates'
     ));
 
     beforeEach(inject(function ($templateCache, $compile, $rootScope) {

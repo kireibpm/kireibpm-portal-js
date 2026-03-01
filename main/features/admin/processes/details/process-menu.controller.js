@@ -3,7 +3,7 @@
   'use strict';
 
   angular
-    .module('org.bonitasoft.features.admin.processes.details')
+    .module('org.kireibpm.features.admin.processes.details')
     .controller('ProcessMenuCtrl', ProcessMenuCtrl);
 
   /* jshint -W003 */

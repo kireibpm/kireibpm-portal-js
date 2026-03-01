@@ -6,7 +6,7 @@
 
     var comparator, dateAgoFilter, moment;
 
-    beforeEach(module('org.bonitasoft.common.moment'));
+    beforeEach(module('org.kireibpm.common.moment'));
 
     beforeEach(inject(function (_dateAgoFilter_, _moment_) {
       dateAgoFilter = _dateAgoFilter_;

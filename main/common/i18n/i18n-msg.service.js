@@ -18,7 +18,7 @@
   'use strict';
 
   angular
-    .module('org.bonitasoft.common.i18n')
+    .module('org.kireibpm.common.i18n')
     .factory('i18nMsg', i18nMsg);
 
   function i18nMsg(i18nService, gettextCatalog) {

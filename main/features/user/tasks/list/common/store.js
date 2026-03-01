@@ -8,9 +8,9 @@
    * store makes request to bonita API and stores the result.
    */
   angular
-    .module('org.bonitasoft.features.user.tasks.app.store', [
+    .module('org.kireibpm.features.user.tasks.app.store', [
       'api.request',
-      'org.bonitasoft.features.user.tasks.app.config',
+      'org.kireibpm.features.user.tasks.app.config',
       'gettext'
     ])
     .service('taskListStore', [

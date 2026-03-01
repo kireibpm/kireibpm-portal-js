@@ -85,9 +85,9 @@
       }
     });
 
-    beforeEach(module('org.bonitasoft.features.admin.applications.edit'));
+    beforeEach(module('org.kireibpm.features.admin.applications.edit'));
     beforeEach(module('org.kireibpm.common.resources'));
-    beforeEach(module('org.bonitasoft.features.admin.applications.details'));
+    beforeEach(module('org.kireibpm.features.admin.applications.details'));
 
     beforeEach(function () {
       // spyOn(console, 'debug');

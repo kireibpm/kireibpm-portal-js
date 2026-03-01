@@ -6,7 +6,7 @@
 
     let taskListStore, taskDetailsHelper, processAPI, formMappingAPI, userTaskAPI, controller, scope, $q, $rootScope;
 
-  beforeEach(module('org.bonitasoft.features.user.tasks.details'));
+  beforeEach(module('org.kireibpm.features.user.tasks.details'));
 
   beforeEach(inject(function(_taskListStore_, _taskDetailsHelper_, _processAPI_, _formMappingAPI_, _userTaskAPI_, $controller, _$q_, _$rootScope_) {
     $q = _$q_;

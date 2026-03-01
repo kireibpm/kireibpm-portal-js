@@ -6,7 +6,7 @@
 
     let $state, userAPI, $q, $rootScope;
 
-    beforeEach(module('org.bonitasoft.features.admin.organisation.users', ($stateProvider) => {
+    beforeEach(module('org.kireibpm.features.admin.organisation.users', ($stateProvider) => {
       $stateProvider.state('bonita', {}); // simulate bonita parent state
     }));
 

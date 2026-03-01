@@ -17,19 +17,19 @@
 (function () {
   'use strict';
 
-  angular.module('org.bonitasoft.features.admin.applications.details', [
+  angular.module('org.kireibpm.features.admin.applications.details', [
     'ui.bootstrap',
     'org.kireibpm.common.resources',
     'ui.router',
-    'org.bonitasoft.common.directives.bootstrap-form-control',
-    'org.bonitasoft.common.directives.avatar-upload',
-    'org.bonitasoft.features.admin.applications.details.page-list',
-    'org.bonitasoft.common.moment',
+    'org.kireibpm.common.directives.bootstrap-form-control',
+    'org.kireibpm.common.directives.avatar-upload',
+    'org.kireibpm.features.admin.applications.details.page-list',
+    'org.kireibpm.common.moment',
     'ui.tree',
-    'org.bonitasoft.service.features',
+    'org.kireibpm.service.features',
     'xeditable',
     'angularFileUpload',
-    'org.bonitasoft.common.i18n'
+    'org.kireibpm.common.i18n'
   ])
 
     .config(['$stateProvider', function ($stateProvider) {

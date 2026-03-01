@@ -12,7 +12,7 @@
    */
 
   angular
-    .module('api.request', ['org.bonitasoft.features.user.tasks.app.config'])
+    .module('api.request', ['org.kireibpm.features.user.tasks.app.config'])
 
     /**
      * @constant Array of page sizes for paginating tasks list

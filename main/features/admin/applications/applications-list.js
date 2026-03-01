@@ -17,19 +17,19 @@
 (function () {
   'use strict';
 
-  angular.module('org.bonitasoft.features.admin.applications.list', [
+  angular.module('org.kireibpm.features.admin.applications.list', [
     'ui.bootstrap',
     'angularFileUpload',
-    'org.bonitasoft.common.directives.bonitaHref',
+    'org.kireibpm.common.directives.bonitaHref',
     'org.kireibpm.common.resources',
     'org.kireibpm.common.resources.store',
-    'org.bonitasoft.features.admin.applications.edit',
-    'org.bonitasoft.features.admin.applications.delete',
-    'org.bonitasoft.common.moment',
+    'org.kireibpm.features.admin.applications.edit',
+    'org.kireibpm.features.admin.applications.delete',
+    'org.kireibpm.common.moment',
     'ui.router',
-    'org.bonitasoft.services.topurl',
-    'org.bonitasoft.bonitable',
-    'org.bonitasoft.templates'
+    'org.kireibpm.services.topurl',
+    'org.kireibpm.bonitable',
+    'org.kireibpm.templates'
   ])
     .config(['$stateProvider', function ($stateProvider) {
       $stateProvider.state('bonita.applications', {

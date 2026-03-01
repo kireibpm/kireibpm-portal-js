@@ -60,7 +60,7 @@
 
   describe('Load the module application-list', function() {
 
-    beforeEach(module('org.bonitasoft.features.admin.applications.list'));
+    beforeEach(module('org.kireibpm.features.admin.applications.list'));
 
     describe('Controller: applicationsListCtrl', function() {
 

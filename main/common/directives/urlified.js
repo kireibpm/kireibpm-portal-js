@@ -16,7 +16,7 @@
 
 (function () {
   'use strict';
-  angular.module('org.bonitasoft.common.directives.urlified', ['org.bonitasoft.common.filters.urlify']).directive('urlified', function ($filter) {
+  angular.module('org.kireibpm.common.directives.urlified', ['org.kireibpm.common.filters.urlify']).directive('urlified', function ($filter) {
     return{
       restrict: 'A',
       require: 'ngModel',

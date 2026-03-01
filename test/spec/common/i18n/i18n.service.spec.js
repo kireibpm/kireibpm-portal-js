@@ -20,7 +20,7 @@ describe('i18nService', function () {
 
   var i18nAPI, gettextCatalog, deferred, rootScope, I18N_KEYS, locale;
 
-  beforeEach(module('org.bonitasoft.common.i18n'));
+  beforeEach(module('org.kireibpm.common.i18n'));
 
   beforeEach(function() {
     module(function($provide){

@@ -2,7 +2,7 @@
   'use strict';
 
   angular
-    .module('org.bonitasoft.features.admin.organisation.users')
+    .module('org.kireibpm.features.admin.organisation.users')
     .controller('UserCustomInfoCtrl', UserCustomInfoCtrl);
 
   function UserCustomInfoCtrl(customInformation, customUserInfoAPI, $q, growl, gettextCatalog) {

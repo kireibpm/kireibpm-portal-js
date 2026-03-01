@@ -3,7 +3,7 @@
   'use strict';
 
   angular
-    .module('org.bonitasoft.features.user.tasks.app.priorities', [
+    .module('org.kireibpm.features.user.tasks.app.priorities', [
       'gettext'
     ])
     .service('priorities', ['gettextCatalog',

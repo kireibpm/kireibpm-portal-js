@@ -6,7 +6,7 @@ describe('preference', function() {
   var DEFAULT_DETAILS;
   var COLUMNS_SETTINGS;
 
-  beforeEach(module('org.bonitasoft.features.user.tasks.app.pref'));
+  beforeEach(module('org.kireibpm.features.user.tasks.app.pref'));
 
   beforeEach(inject( function($injector){
     pref = $injector.get('preference');

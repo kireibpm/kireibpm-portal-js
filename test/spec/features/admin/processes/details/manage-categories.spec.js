@@ -21,7 +21,7 @@
       process, allCategories, q, selectedCategories, modalInstance, categoryManager,
       cat1, cat2, cat3;
 
-    beforeEach(module('org.bonitasoft.features.admin.processes.details.information.categories'));
+    beforeEach(module('org.kireibpm.features.admin.processes.details.information.categories'));
 
     describe('controller ', function () {
       beforeEach(inject(function ($rootScope, $controller, $q) {

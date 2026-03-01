@@ -20,7 +20,7 @@ describe('locale service', function() {
 
   var locale, $cookies;
 
-  beforeEach(module('org.bonitasoft.common.i18n'));
+  beforeEach(module('org.kireibpm.common.i18n'));
 
   beforeEach(inject(function(_$cookies_, _locale_) {
     $cookies = _$cookies_;

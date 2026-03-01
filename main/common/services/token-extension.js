@@ -17,11 +17,11 @@
 (function() {
   'use strict';
   /**
-  * org.bonitasoft.service.token Module
+  * org.kireibpm.service.token Module
   *
   * manage gwt token
   */
-  angular.module('org.bonitasoft.service.token', []).service('TokenExtensionService', function(){
+  angular.module('org.kireibpm.service.token', []).service('TokenExtensionService', function(){
       var tokenExtension = {
         value : 'admin'
       };

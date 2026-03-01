@@ -2,7 +2,7 @@
   'use strict';
 
   angular
-    .module('org.bonitasoft.features.admin.applications')
+    .module('org.kireibpm.features.admin.applications')
     .controller('importApplicationCtrl', ImportApplicationCtrl);
 
   function ImportApplicationCtrl($scope, $modalInstance, FileUploader, importApplication) {

@@ -36,7 +36,7 @@ describe('taskApp', function(){
     var $q, location;
     var preference, taskFilters;
 
-    beforeEach(module('org.bonitasoft.features.user.tasks.app'));
+    beforeEach(module('org.kireibpm.features.user.tasks.app'));
 
     beforeEach(inject(function($injector){
       $q = $injector.get('$q');
@@ -497,7 +497,7 @@ describe('taskApp', function(){
 
     // mock directive controller
     beforeEach(function(){
-      module('org.bonitasoft.features.user.tasks.app', function($provide, $controllerProvider) {
+      module('org.kireibpm.features.user.tasks.app', function($provide, $controllerProvider) {
         $controllerProvider.register('TaskAppCtrl', function() {
           this.init = jasmine.createSpy('init');
         });

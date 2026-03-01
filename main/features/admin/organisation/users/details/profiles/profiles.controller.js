@@ -2,7 +2,7 @@
   'use strict';
 
   angular
-    .module('org.bonitasoft.features.admin.organisation.users')
+    .module('org.kireibpm.features.admin.organisation.users')
     .controller('UserProfiles', UserProfiles);
 
   function UserProfiles($scope, user, profiles, memberships, $modal, membershipAPI, growl, gettextCatalog, $state) {

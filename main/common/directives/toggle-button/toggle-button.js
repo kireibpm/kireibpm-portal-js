@@ -16,7 +16,7 @@
 
 (function() {
   'use strict';
-  angular.module('org.bonitasoft.common.directives.toggleButton', []).directive('toggleButton', function() {
+  angular.module('org.kireibpm.common.directives.toggleButton', []).directive('toggleButton', function() {
     // Runs during compile
     return {
       restrict: 'E', // E = Element, A = Attribute, C = Class, M = Comment

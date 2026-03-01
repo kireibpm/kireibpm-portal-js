@@ -2,7 +2,7 @@
   'use strict';
 
   angular
-    .module('org.bonitasoft.common.directives.avatar-upload', [])
+    .module('org.kireibpm.common.directives.avatar-upload', [])
     .directive('boAvatarUpload', boAvatarUpload);
 
   function boAvatarUpload() {

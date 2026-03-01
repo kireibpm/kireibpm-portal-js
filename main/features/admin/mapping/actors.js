@@ -17,15 +17,15 @@
 (function() {
   'use strict';
   /**
-   * org.bonitasoft.common.actors.selectbox Module
+   * org.kireibpm.common.actors.selectbox Module
    *
    * contains definition of the actors selectbox directive
    */
-  angular.module('org.bonitasoft.common.actors.selectbox', [
-    'org.bonitasoft.common.i18n',
-    'org.bonitasoft.features.admin.mappings',
+  angular.module('org.kireibpm.common.actors.selectbox', [
+    'org.kireibpm.common.i18n',
+    'org.kireibpm.features.admin.mappings',
     'isteven-multi-select',
-    'org.bonitasoft.service.debounce'
+    'org.kireibpm.service.debounce'
   ]).directive('actorsSelectBox', function() {
     return {
       priority: 10000,

@@ -18,9 +18,9 @@
   'use strict';
 
   angular
-    .module('org.bonitasoft.common.directives.tenantResourceStatus',
+    .module('org.kireibpm.common.directives.tenantResourceStatus',
       ['org.kireibpm.common.resources',
-        'org.bonitasoft.common.moment',
+        'org.kireibpm.common.moment',
         'gettext'
       ])
     .directive('boTenantResourceStatus', function () {

@@ -3,7 +3,7 @@
   'use strict';
 
   angular
-    .module('org.bonitasoft.features.user.tasks.list')
+    .module('org.kireibpm.features.user.tasks.list')
     .config(routes);
 
   function routes($urlRouterProvider) {

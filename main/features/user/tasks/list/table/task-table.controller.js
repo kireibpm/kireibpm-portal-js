@@ -2,7 +2,7 @@
   'use strict';
 
   angular
-    .module('org.bonitasoft.features.user.tasks.list.table')
+    .module('org.kireibpm.features.user.tasks.list.table')
     .controller('TaskTableCtrl', TaskTableCtrl);
 
   function TaskTableCtrl($scope, TASK_FILTERS, moment, gettextCatalog) {

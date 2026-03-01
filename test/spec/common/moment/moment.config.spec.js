@@ -5,7 +5,7 @@
     var moment;
 
     beforeEach(() => {
-      module('org.bonitasoft.common.moment', ($provide) => {
+      module('org.kireibpm.common.moment', ($provide) => {
 
         // mock locale to `de`
         $provide.value('locale', {

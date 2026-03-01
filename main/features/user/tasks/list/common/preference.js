@@ -17,7 +17,7 @@
    *                            for list only layout
    */
   angular
-    .module('org.bonitasoft.features.user.tasks.app.pref', [ 'ngStorage', 'org.bonitasoft.features.user.tasks.app.config' ])
+    .module('org.kireibpm.features.user.tasks.app.pref', [ 'ngStorage', 'org.kireibpm.features.user.tasks.app.config' ])
     .service('preference', ['$localStorage', 'DEFAULT_DETAILS', 'COLUMNS_SETTINGS',
 
       function ($localStorage, DEFAULT_DETAILS, COLUMNS_SETTINGS) {

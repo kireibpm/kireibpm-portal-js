@@ -6,7 +6,7 @@
 
     let controller, scope, customUserInfoAPI, growl, $q;
 
-    beforeEach(module('org.bonitasoft.features.admin.organisation.users'));
+    beforeEach(module('org.kireibpm.features.admin.organisation.users'));
 
     beforeEach(inject(function ($controller, $rootScope, _$q_) {
       $q = _$q_;

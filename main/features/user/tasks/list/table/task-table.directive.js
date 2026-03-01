@@ -3,7 +3,7 @@
   'use strict';
 
   angular
-    .module('org.bonitasoft.features.user.tasks.list.table')
+    .module('org.kireibpm.features.user.tasks.list.table')
     .directive('taskTable', taskTableDirective);
 
   /**

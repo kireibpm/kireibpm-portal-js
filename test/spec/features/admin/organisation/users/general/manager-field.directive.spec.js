@@ -5,7 +5,7 @@
 
     let element, scope, modelCtrl, $timeout;
 
-    beforeEach(module('org.bonitasoft.features.admin.organisation.users', 'org.bonitasoft.templates'));
+    beforeEach(module('org.kireibpm.features.admin.organisation.users', 'org.kireibpm.templates'));
 
     beforeEach(inject(function ($compile, $rootScope, _$timeout_) {
       scope = $rootScope.$new();

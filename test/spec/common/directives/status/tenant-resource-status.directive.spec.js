@@ -19,8 +19,8 @@
 
   describe('status directive', () => {
 
-    beforeEach(module('org.bonitasoft.common.directives.tenantResourceStatus'));
-    beforeEach(module('org.bonitasoft.templates'));
+    beforeEach(module('org.kireibpm.common.directives.tenantResourceStatus'));
+    beforeEach(module('org.kireibpm.templates'));
 
 
     var element, scope, userAPI, getUserRequest, gettext, $q;

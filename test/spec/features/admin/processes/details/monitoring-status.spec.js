@@ -13,8 +13,8 @@
     function() {
       var scope, compile, archivedCaseAPI, q, defferedArchivedCases, controller, httpBackend, mockedWindowApps;
 
-      beforeEach(module('org.bonitasoft.templates'));
-      beforeEach(angular.mock.module('org.bonitasoft.features.admin.processes.details.monitoringStatus',
+      beforeEach(module('org.kireibpm.templates'));
+      beforeEach(angular.mock.module('org.kireibpm.features.admin.processes.details.monitoringStatus',
         function($provide) {
           $provide.factory('ArchivedCaseAPI', function() {
             // Service/Factory Mock
@@ -30,7 +30,7 @@
           $provide.value('$window', mockedWindowApps);
       }));
 
-      beforeEach(module('org.bonitasoft.features.admin.processes.details.monitoringStatus'));
+      beforeEach(module('org.kireibpm.features.admin.processes.details.monitoringStatus'));
 
       beforeEach(inject(function($rootScope, $compile, $q, ArchivedCaseAPI, $controller, $httpBackend) {
         q = $q;

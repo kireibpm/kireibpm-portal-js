@@ -5,7 +5,7 @@
 
     var debounce, $timeout;
 
-    beforeEach(module('org.bonitasoft.service.debounce'));
+    beforeEach(module('org.kireibpm.service.debounce'));
 
     beforeEach(inject(function (_debounce_, _$timeout_) {
       debounce = _debounce_;

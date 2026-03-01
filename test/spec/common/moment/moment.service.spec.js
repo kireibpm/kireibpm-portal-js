@@ -6,7 +6,7 @@
 
     var moment;
 
-    beforeEach(module('org.bonitasoft.common.moment'));
+    beforeEach(module('org.kireibpm.common.moment'));
 
     beforeEach(inject(function(_moment_) {
       moment = _moment_;

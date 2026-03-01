@@ -3,7 +3,7 @@
 describe('Actors select box', () => {
 
   let actorsSelectBoxCtrl, $scope, $http, controller, MappingService, $timeout;
-  beforeEach(angular.mock.module('org.bonitasoft.common.actors.selectbox'));
+  beforeEach(angular.mock.module('org.kireibpm.common.actors.selectbox'));
 
   beforeEach(inject(($controller, $rootScope, _$httpBackend_, _MappingService_, _$timeout_) => {
     $scope = $rootScope.$new();

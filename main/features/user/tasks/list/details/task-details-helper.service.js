@@ -3,7 +3,7 @@
   'use strict';
 
   angular
-    .module('org.bonitasoft.features.user.tasks.details')
+    .module('org.kireibpm.features.user.tasks.details')
     .service('taskDetailsHelper', taskDetailsHelperService);
 
   function taskDetailsHelperService(taskListStore, preference, humanTaskAPI, ngToast, gettextCatalog) {

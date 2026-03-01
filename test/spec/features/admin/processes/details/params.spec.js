@@ -19,7 +19,7 @@
   describe('ProcessInformationCtrl', function() {
     var scope, processParamsCtrl, parameters, featureManager, controller, process, parameterAPI, q, TYPE_ERROR_MESSAGE, i18nService;
 
-    beforeEach(module('org.bonitasoft.features.admin.processes.details.params'));
+    beforeEach(module('org.kireibpm.features.admin.processes.details.params'));
 
     beforeEach(inject(function($rootScope, $controller, $q, _TYPE_ERROR_MESSAGE_, _i18nService_) {
       TYPE_ERROR_MESSAGE = _TYPE_ERROR_MESSAGE_;

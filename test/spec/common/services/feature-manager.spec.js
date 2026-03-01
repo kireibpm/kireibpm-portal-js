@@ -19,7 +19,7 @@
   describe('FeatureManager service', function() {
     var featureManager, featureManagerResolver, featureAPI, q, scope, deferred;
 
-    beforeEach(module('org.bonitasoft.service.features'));
+    beforeEach(module('org.kireibpm.service.features'));
 
     beforeEach(function() {
 

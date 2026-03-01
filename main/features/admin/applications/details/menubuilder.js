@@ -14,7 +14,7 @@
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
 
-angular.module('org.bonitasoft.features.admin.applications.details').controller('actionBarCtrl', ['$scope', '$modal', 'menuFactory',
+angular.module('org.kireibpm.features.admin.applications.details').controller('actionBarCtrl', ['$scope', '$modal', 'menuFactory',
   function($scope, $modal, menuFactory) {
     'use strict';
 
@@ -119,7 +119,7 @@ angular.module('org.bonitasoft.features.admin.applications.details').controller(
   }
 ]);
 
-angular.module('org.bonitasoft.features.admin.applications.details').controller('addCustomMenuCtrl', ['$scope', '$modalInstance', 'store', 'menuUtils', 'applicationPageAPI', 'AppID', 'customDataModal', 'i18nMsg',
+angular.module('org.kireibpm.features.admin.applications.details').controller('addCustomMenuCtrl', ['$scope', '$modalInstance', 'store', 'menuUtils', 'applicationPageAPI', 'AppID', 'customDataModal', 'i18nMsg',
   function($scope, $modalInstance, store, menuUtils, applicationPageAPI, AppID, customDataModal, i18nMsg) {
 
     'use strict';
@@ -199,7 +199,7 @@ angular.module('org.bonitasoft.features.admin.applications.details').controller(
   }
 ]);
 
-angular.module('org.bonitasoft.features.admin.applications.details').controller('menuCreatorCtrl', ['$rootScope', '$scope', '$modal', 'menuFactory',
+angular.module('org.kireibpm.features.admin.applications.details').controller('menuCreatorCtrl', ['$rootScope', '$scope', '$modal', 'menuFactory',
   function($rootScope, $scope, $modal, menuFactory) {
 
     'use strict';
@@ -287,7 +287,7 @@ angular.module('org.bonitasoft.features.admin.applications.details').controller(
   }
 ]);
 
-angular.module('org.bonitasoft.features.admin.applications.details').controller('menuListCtrl', ['$scope', 'menuFactory', 'menuConvertor', 'menuUtils',
+angular.module('org.kireibpm.features.admin.applications.details').controller('menuListCtrl', ['$scope', 'menuFactory', 'menuConvertor', 'menuUtils',
   function($scope, menuFactory, menuConvertor, menuUtils) {
 
     'use strict';
@@ -336,7 +336,7 @@ angular.module('org.bonitasoft.features.admin.applications.details').controller(
   }
 ]);
 
-angular.module('org.bonitasoft.features.admin.applications.details').directive('actionBar', function() {
+angular.module('org.kireibpm.features.admin.applications.details').directive('actionBar', function() {
 
   'use strict';
 
@@ -359,7 +359,7 @@ angular.module('org.bonitasoft.features.admin.applications.details').directive('
 
 });
 
-angular.module('org.bonitasoft.features.admin.applications.details').directive('menuCreator', function() {
+angular.module('org.kireibpm.features.admin.applications.details').directive('menuCreator', function() {
 
   'use strict';
 
@@ -375,7 +375,7 @@ angular.module('org.bonitasoft.features.admin.applications.details').directive('
 
 });
 
-angular.module('org.bonitasoft.features.admin.applications.details').directive('menuList', function() {
+angular.module('org.kireibpm.features.admin.applications.details').directive('menuList', function() {
 
   'use strict';
 
@@ -390,7 +390,7 @@ angular.module('org.bonitasoft.features.admin.applications.details').directive('
   };
 });
 
-angular.module('org.bonitasoft.features.admin.applications.details').factory('menuConvertor', ['menuUtils',
+angular.module('org.kireibpm.features.admin.applications.details').factory('menuConvertor', ['menuUtils',
   function(menuUtils) {
 
     'use strict';
@@ -503,7 +503,7 @@ angular.module('org.bonitasoft.features.admin.applications.details').factory('me
   }
 ]);
 
-angular.module('org.bonitasoft.features.admin.applications.details').factory('menuUtils', function() {
+angular.module('org.kireibpm.features.admin.applications.details').factory('menuUtils', function() {
 
   'use strict';
 
@@ -548,7 +548,7 @@ angular.module('org.bonitasoft.features.admin.applications.details').factory('me
 
 });
 
-angular.module('org.bonitasoft.features.admin.applications.details').service('menuFactory', ['$rootScope', '$q', 'menuConvertor', 'applicationMenuAPI', 'menuUtils', 'store', 'i18nService',
+angular.module('org.kireibpm.features.admin.applications.details').service('menuFactory', ['$rootScope', '$q', 'menuConvertor', 'applicationMenuAPI', 'menuUtils', 'store', 'i18nService',
   function($rootScope, $q, menuConvertor, applicationMenuAPI, menuUtils, store, i18nService) {
 
     'use strict';

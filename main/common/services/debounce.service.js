@@ -27,7 +27,7 @@
   }
 
   angular
-    .module('org.bonitasoft.service.debounce', [])
+    .module('org.kireibpm.service.debounce', [])
     .provider('debounce', DebounceProvider);
 
 })();

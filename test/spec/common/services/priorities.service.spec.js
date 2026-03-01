@@ -6,7 +6,7 @@
 
     var priorities;
 
-    beforeEach(module('org.bonitasoft.features.user.tasks.app.priorities'));
+    beforeEach(module('org.kireibpm.features.user.tasks.app.priorities'));
 
     beforeEach(inject(function(_priorities_) {
       priorities = _priorities_;

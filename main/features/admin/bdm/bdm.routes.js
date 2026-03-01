@@ -3,7 +3,7 @@
   'use strict';
 
   angular
-    .module('org.bonitasoft.features.admin.bdm')
+    .module('org.kireibpm.features.admin.bdm')
     .config(routes);
 
   function routes($stateProvider) {

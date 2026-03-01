@@ -16,10 +16,10 @@
 (function() {
   'use strict';
 
-  angular.module('org.bonitasoft.features.admin.applications', [
+  angular.module('org.kireibpm.features.admin.applications', [
     'org.kireibpm.common.resources',
-    'org.bonitasoft.features.admin.applications.list',
-    'org.bonitasoft.features.admin.applications.details',
+    'org.kireibpm.features.admin.applications.list',
+    'org.kireibpm.features.admin.applications.details',
     'angularFileUpload',
     'ui.bootstrap'
   ]);

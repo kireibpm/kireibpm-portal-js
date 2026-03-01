@@ -18,7 +18,7 @@
   'use strict';
   describe('manage top url service', function () {
     var manageTopUrl;
-    beforeEach(module('org.bonitasoft.services.topurl'));
+    beforeEach(module('org.kireibpm.services.topurl'));
     var mockedWindow;
     beforeEach(function(){
       mockedWindow = {

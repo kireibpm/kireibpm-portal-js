@@ -21,7 +21,7 @@
 
     var $compile, scope, rootScope;
 
-    beforeEach(module('org.bonitasoft.features.admin.applications.details', 'org.bonitasoft.templates'));
+    beforeEach(module('org.kireibpm.features.admin.applications.details', 'org.kireibpm.templates'));
 
     beforeEach(inject(function ($injector, $rootScope) {
       $compile = $injector.get('$compile');

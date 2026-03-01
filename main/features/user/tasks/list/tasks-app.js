@@ -5,12 +5,12 @@
    */
 
   angular
-  .module('org.bonitasoft.features.user.tasks.app', [
-    'org.bonitasoft.features.user.tasks.app.store',
-    'org.bonitasoft.features.user.tasks.app.pref',
-    'org.bonitasoft.features.user.tasks.app.config',
+  .module('org.kireibpm.features.user.tasks.app', [
+    'org.kireibpm.features.user.tasks.app.store',
+    'org.kireibpm.features.user.tasks.app.pref',
+    'org.kireibpm.features.user.tasks.app.config',
     'api.request',
-    'org.bonitasoft.features.user.tasks.ui.iframe.spy',
+    'org.kireibpm.features.user.tasks.ui.iframe.spy',
     'common.screen',
     'common.iframe',
     'org.kireibpm.common.resources',

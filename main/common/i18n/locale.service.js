@@ -3,7 +3,7 @@
   'use strict';
 
   angular
-    .module('org.bonitasoft.common.i18n')
+    .module('org.kireibpm.common.i18n')
     .service('locale', localeService);
 
   function localeService($cookies) {

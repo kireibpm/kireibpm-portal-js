@@ -17,15 +17,15 @@
 (function() {
   'use strict';
 
-  angular.module('org.bonitasoft.features.admin.processes.editActorMembers', [
+  angular.module('org.kireibpm.features.admin.processes.editActorMembers', [
     'ui.bootstrap',
-    'org.bonitasoft.common.i18n',
+    'org.kireibpm.common.i18n',
     'ui.router',
     'angular-growl',
     'isteven-multi-select',
     'org.kireibpm.common.resources.store',
-    'org.bonitasoft.features.admin.mappings',
-    'org.bonitasoft.common.actors.selectbox'
+    'org.kireibpm.features.admin.mappings',
+    'org.kireibpm.common.actors.selectbox'
   ])
     .controller('EditActorMembersCtrl', function($modalInstance, actorMemberAPI, actor, memberProfile, process, i18nService, $q, defaultLocalLang, MAPPING_PROFILES, MappingService) {
       var vm = this;

@@ -4,8 +4,8 @@
   describe('password directive', () => {
 
     beforeEach(module(
-      'org.bonitasoft.features.admin.organisation.users',
-      'org.bonitasoft.templates'
+      'org.kireibpm.features.admin.organisation.users',
+      'org.kireibpm.templates'
     ));
 
     let element, scope;

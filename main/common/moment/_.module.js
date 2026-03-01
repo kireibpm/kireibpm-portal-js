@@ -18,8 +18,8 @@
   'use strict';
 
   angular
-    .module('org.bonitasoft.common.moment', [
-      'org.bonitasoft.common.i18n',
+    .module('org.kireibpm.common.moment', [
+      'org.kireibpm.common.i18n',
       'gettext'
     ]);
 

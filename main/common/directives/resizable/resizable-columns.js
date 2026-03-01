@@ -16,7 +16,7 @@
 
 (function() {
   'use strict';
-  angular.module('org.bonitasoft.common.table.resizable', [])
+  angular.module('org.kireibpm.common.table.resizable', [])
     .directive('resizableColumn', function ($timeout) {
       return {
         restrict: 'A',

@@ -3,7 +3,7 @@
 
   describe('avatar upload', () => {
 
-    beforeEach(module('angularFileUpload', 'org.bonitasoft.common.directives.avatar-upload', 'org.bonitasoft.templates'));
+    beforeEach(module('angularFileUpload', 'org.kireibpm.common.directives.avatar-upload', 'org.kireibpm.templates'));
 
     describe('on success', () => {
       let element, scope, $state, $q;

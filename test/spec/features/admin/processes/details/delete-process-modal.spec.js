@@ -20,7 +20,7 @@
   describe('delete process modal instance controller', function () {
     var scope, $q, controller, modalInstance, process;
 
-    beforeEach(module('org.bonitasoft.features.admin.processes.details'));
+    beforeEach(module('org.kireibpm.features.admin.processes.details'));
 
     beforeEach(inject(function ($rootScope, $controller, _$q_) {
       scope = $rootScope.$new();

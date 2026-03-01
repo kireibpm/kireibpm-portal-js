@@ -19,7 +19,7 @@ describe('urlified', function () {
 
   var scope, $compile, urlify, ngModelCtrl, setInputValue, element;
 
-  beforeEach(module('org.bonitasoft.common.directives.urlified'));
+  beforeEach(module('org.kireibpm.common.directives.urlified'));
 
   beforeEach(module(function ($filterProvider) {
     urlify = jasmine.createSpy();

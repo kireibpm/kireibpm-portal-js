@@ -28,7 +28,7 @@
     });
   }
 
-  angular.module('org.bonitasoft.common.directives.bootstrap-form-control', [])
+  angular.module('org.kireibpm.common.directives.bootstrap-form-control', [])
     .directive('bootstrapFormControl', function ($log) {
 
       return {

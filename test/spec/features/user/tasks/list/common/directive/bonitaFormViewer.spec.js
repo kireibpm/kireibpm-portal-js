@@ -4,8 +4,8 @@ describe('iframe directive', function(){
   var element;
   var scope;
 
-  beforeEach(module('org.bonitasoft.features.user.tasks.ui.iframe'));
-  beforeEach(module('org.bonitasoft.portalTemplates'));
+  beforeEach(module('org.kireibpm.features.user.tasks.ui.iframe'));
+  beforeEach(module('org.kireibpm.portalTemplates'));
 
   var $httpBackend;
   var $timeout;

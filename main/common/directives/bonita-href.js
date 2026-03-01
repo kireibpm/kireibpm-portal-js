@@ -20,7 +20,7 @@
   /**
    * Attach a custom click event to a button, it provides routing for iframe too.
    */
-  angular.module('org.bonitasoft.common.directives.bonitaHref', ['org.bonitasoft.services.topurl'])
+  angular.module('org.kireibpm.common.directives.bonitaHref', ['org.kireibpm.services.topurl'])
   .directive('bonitaHref',
     function(manageTopUrl) {
       return {

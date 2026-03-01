@@ -45,7 +45,7 @@
 
     var aComment = {'processInstanceId': '1002', 'postDate': '2016-03-08 16:49:45.768', 'id': '60004', 'userId': '4', 'content': 'coucou'};
 
-    beforeEach(module('org.bonitasoft.features.user.tasks.list.comments'));
+    beforeEach(module('org.kireibpm.features.user.tasks.list.comments'));
 
     beforeEach(inject(function(_$httpBackend_, _commentsService_) {
       $httpBackend = _$httpBackend_;

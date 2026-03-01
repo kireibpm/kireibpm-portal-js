@@ -9,7 +9,7 @@
 (function () {
   'use strict';
 
-  angular.module('org.bonitasoft.features.admin.bdm')
+  angular.module('org.kireibpm.features.admin.bdm')
     .controller('AddBDMPopupCtrl', AddBDMPopupCtrl);
 
   function AddBDMPopupCtrl($scope, $modalInstance, FileUploader, gettext, bonitaVersion, isBDMInstalled, $sce) {
