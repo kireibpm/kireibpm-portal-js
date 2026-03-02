@@ -30,7 +30,7 @@
         }
 
         if(!output) {
-          throw new Error('[com.bonitasoft.common.i18n.filters@dateI18nFilter] You cannot use the date filter without a format');
+          throw new Error('[org.kireibpm.common.i18n.filters@dateI18nFilter] You cannot use the date filter without a format');
         }
         return moment(+input).format(output);
       };

@@ -35,7 +35,7 @@ describe('dateI18n filter', function() {
   it('should throw an error if no output filter is set', function() {
     expect(function() {
       dateI18nFilter(Date.now());
-    }).toThrowError('[com.bonitasoft.common.i18n.filters@dateI18nFilter] You cannot use the date filter without a format');
+    }).toThrowError('[org.kireibpm.common.i18n.filters@dateI18nFilter] You cannot use the date filter without a format');
   });
 
   it('should convert a date to a specific format', function() {

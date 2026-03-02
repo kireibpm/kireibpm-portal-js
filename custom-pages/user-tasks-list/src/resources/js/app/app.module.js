@@ -2,7 +2,7 @@
 
   'use strict';
 
-  angular.module('org.bonitasoft.portal', [
+  angular.module('org.kireibpm.portal', [
     'org.bonitasoft.features.user.tasks',
     'angular-growl',
     'org.bonitasoft.services.topurl',
@@ -18,5 +18,7 @@
     'as.sortable',
     'org.bonitasoft.common.resources.store'
   ]);
+
+  angular.module('org.bonitasoft.portal', ['org.kireibpm.portal']);
 
 })();

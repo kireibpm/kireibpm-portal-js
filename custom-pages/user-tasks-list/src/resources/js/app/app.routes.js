@@ -3,7 +3,7 @@
   'use strict';
 
   angular
-    .module('org.bonitasoft.portal')
+    .module('org.kireibpm.portal')
     .config(routes);
 
   function routes($urlRouterProvider) {
