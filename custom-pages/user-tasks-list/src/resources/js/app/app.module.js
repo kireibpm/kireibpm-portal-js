@@ -3,20 +3,20 @@
   'use strict';
 
   angular.module('org.kireibpm.portal', [
-    'org.bonitasoft.features.user.tasks',
+    'org.kireibpm.features.user.tasks',
     'angular-growl',
-    'org.bonitasoft.services.topurl',
+    'org.kireibpm.services.topurl',
     'ui.bootstrap',
     'ngAnimate',
-    'org.bonitasoft.bonitable',
-    'org.bonitasoft.bonitable.selectable',
-    'org.bonitasoft.bonitable.repeatable',
-    'org.bonitasoft.bonitable.sortable',
-    'org.bonitasoft.bonitable.storable',
-    'org.bonitasoft.bonitable.settings',
-    'org.bonitasoft.templates',
+    'org.kireibpm.bonitable',
+    'org.kireibpm.bonitable.selectable',
+    'org.kireibpm.bonitable.repeatable',
+    'org.kireibpm.bonitable.sortable',
+    'org.kireibpm.bonitable.storable',
+    'org.kireibpm.bonitable.settings',
+    'org.kireibpm.templates',
     'as.sortable',
-    'org.bonitasoft.common.resources.store'
+    'org.kireibpm.common.resources.store'
   ]);
 
   angular.module('org.bonitasoft.portal', ['org.kireibpm.portal']);

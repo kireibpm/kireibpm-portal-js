@@ -56,7 +56,7 @@ gulp.task('compile:less', gulp.series('replace:less', () => {
 gulp.task('compile:templates', () => {
   return gulp.src(paths.html)
     .pipe(html2js({
-      moduleName: 'org.bonitasoft.portalTemplates',
+      moduleName: 'org.kireibpm.portalTemplates',
       prefix: 'portalTemplates/user/tasks/'
     }))
     .pipe(concat('templates.js'))
