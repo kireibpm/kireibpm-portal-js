@@ -65,7 +65,7 @@ module.exports = function(config) {
       'main/assets/bootstrap/dist/js/bootstrap.js',
       'main/assets/ng-sortable/dist/ng-sortable.js',
       'main/assets/ngstorage/ngStorage.js',
-      'main/assets/bonita-js-components/dist/bonita-lib-tpl.js',
+      'main/assets/kireibpm-js-components/dist/bonita-lib-tpl.js',
       'main/assets/bootstrap-tags/dist/js/bootstrap-tags.js',
       'main/assets/bootstrap-toggle/js/bootstrap-toggle.min.js',
       'main/assets/jquery-resizable-columns/dist/jquery.resizableColumns.min.js',

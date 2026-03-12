@@ -23,7 +23,7 @@ module.exports = {
       'angular-touch/angular-touch.min.js',
       'angular-ui-router/release/angular-ui-router.min.js',
       'ng-sortable/dist/ng-sortable.min.js',
-      'bonita-js-components/dist/bonita-lib-tpl.min.js',
+      'kireibpm-js-components/dist/bonita-lib-tpl.min.js',
       'ngtoast/dist/ngToast.min.js',
       'angular-growl-2/build/angular-growl.min.js',
       'keymaster/keymaster.js',
@@ -41,7 +41,7 @@ module.exports = {
 
     css: [
       'bootstrap/dist/css/bootstrap.min.css',
-      'bonita-js-components/dist/bonita-lib.min.css',
+      'kireibpm-js-components/dist/bonita-lib.min.css',
       'ngtoast/dist/ngToast.min.css',
       'ng-sortable/dist/ng-sortable.min.css'
     ].map((path) => `${bowerComponents}/${path}`),
