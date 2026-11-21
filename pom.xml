@@ -90,6 +90,59 @@
                     </execution>
                 </executions>
             </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-install-plugin</artifactId>
+                <executions>
+                    <execution>
+                        <id>install-legacy-bonitasoft-portal-pom</id>
+                        <phase>install</phase>
+                        <goals>
+                            <goal>install-file</goal>
+                        </goals>
+                        <configuration>
+                            <file>${project.basedir}/pom.xml</file>
+                            <groupId>org.bonitasoft.web</groupId>
+                            <artifactId>bonita-portal-js</artifactId>
+                            <version>${project.version}</version>
+                            <packaging>pom</packaging>
+                            <generatePom>true</generatePom>
+                        </configuration>
+                    </execution>
+                    <execution>
+                        <id>install-legacy-bonitasoft-portal-app</id>
+                        <phase>install</phase>
+                        <goals>
+                            <goal>install-file</goal>
+                        </goals>
+                        <configuration>
+                            <file>${project.build.directory}/${project.artifactId}-${project.version}-app.zip</file>
+                            <groupId>org.bonitasoft.web</groupId>
+                            <artifactId>bonita-portal-js</artifactId>
+                            <version>${project.version}</version>
+                            <classifier>app</classifier>
+                            <packaging>zip</packaging>
+                            <generatePom>true</generatePom>
+                        </configuration>
+                    </execution>
+                    <execution>
+                        <id>install-legacy-bonitasoft-portal-css</id>
+                        <phase>install</phase>
+                        <goals>
+                            <goal>install-file</goal>
+                        </goals>
+                        <configuration>
+                            <file>${project.build.directory}/${project.artifactId}-${project.version}-css.zip</file>
+                            <groupId>org.bonitasoft.web</groupId>
+                            <artifactId>bonita-portal-js</artifactId>
+                            <version>${project.version}</version>
+                            <classifier>css</classifier>
+                            <packaging>zip</packaging>
+                            <generatePom>true</generatePom>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
         </plugins>
     </build>
 
